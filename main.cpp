@@ -11,13 +11,6 @@ void center_digit() {
     (void)center;
 }
 
-void sum_evens() {
-    int values[5] = {2, 4, 6, 8, 10};
-    int acc = 0;
-    for (int i = 0; i < 5; ++i) acc += values[i];
-    (void)acc;
-}
-
 void least_multiple() {
     int a = 6, b = 8;
     int x = a, y = b;
@@ -30,25 +23,18 @@ void least_multiple() {
     (void)lcm;
 }
 
-void char_frequency() {
-    std::string text = "banana";
-    int count = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        if (text[i] == 'a') count += 1;
-    }
-    (void)count;
-}
-
 extern "C" int radiant_marble();
-extern "C" void silver_ripple();
-extern "C" void noble_compass();
+extern "C" void silver_crescent();
+extern "C" void serene_canyon();
+extern "C" void sable_grove();
+extern "C" void still_haven();
 
 int main() {
     center_digit();
-    sum_evens();
     least_multiple();
-    char_frequency();
-    silver_ripple();
-    noble_compass();
+    silver_crescent();
+    serene_canyon();
+    sable_grove();
+    still_haven();
     return radiant_marble();
 }
